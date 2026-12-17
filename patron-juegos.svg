@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="278" viewBox="0 0 310 278"><g fill="none" stroke="#cda7f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".29">
+<g transform="translate(32 40) rotate(-16)"><rect x="-16" y="-16" width="32" height="32" rx="6"/><path d="M-8-7h.2M0 0h.2M8 7h.2" stroke-width="4"/></g>
+<g transform="translate(128 106) rotate(18)" stroke="#9fe7d3"><rect x="-15" y="-24" width="30" height="48" rx="5"/><path d="M0-12l7 12-7 12-7-12z"/></g>
+<g transform="translate(231 47) rotate(11)"><path d="M0-18v36m-12-27h24v18h-24z"/></g>
+<g transform="translate(263 184) rotate(-13)" stroke="#ffd0a4"><rect x="-22" y="-12" width="44" height="24" rx="5"/><path d="M0 -12v24m-11 0v-.1m0-7v-.1m21 0v-.1m0 7v-.1m0-14v-.1" stroke-width="2.5"/></g>
+<g transform="translate(52 202)" stroke="#f0aacd"><circle r="16"/><circle r="9"/><path d="M-12 17v4q12 6 24 0v-4"/></g>
+<g transform="translate(145 239) rotate(-12)"><path d="M0-19a7 7 0 0 1 4 13l9 4 5 7-7 4-6-5 3 12H-8l3-12-6 5-7-4 5-7 9-4A7 7 0 0 1 0-19Z"/></g>
+<path d="M187 120v11m-5-5h10M83 11v9m-4-4h8m215 93v9m-4-4h8m-99 122v9m-4-4h8M16 126v9m-4-4h8"/>
+</g></svg>

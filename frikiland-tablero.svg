@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="desk" x2="1" y2="1"><stop stop-color="#1b3643"/><stop offset="1" stop-color="#62437d"/></linearGradient>
+ <pattern id="felt" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 5h18M5 0v18" stroke="#fdf1e6" stroke-width=".55" opacity=".21"/><circle cx="7" cy="7" r=".65" fill="#fcdeb8" opacity=".45"/></pattern>
+ <linearGradient id="board" x2=".95" y2="1"><stop stop-color="#ffc58f"/><stop offset="1" stop-color="#b079ac"/></linearGradient>
+ <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#c5f6df"/><stop offset="1" stop-color="#73ccac"/></linearGradient>
+ <g id="pip" fill="#453251"><circle r="3.1"/></g>
+ <g id="token"><path d="M0-29c6 0 10 4 10 9 0 4-2 6-4 8l8 3 6 8-7 5-6-4 4 12h-22l4-12-6 4-7-5 6-8 8-3c-2-2-4-4-4-8 0-5 4-9 10-9Z" stroke="#403452" stroke-width="2.2" stroke-linejoin="round"/><path d="M-5-21q2-4 6-3" stroke="#fff3df" stroke-linecap="round" stroke-width="2.3" opacity=".78" fill="none"/></g>
+</defs>
+<style>
+ .walk{animation:walk 4.7s ease-in-out infinite;transform-origin:0 0}.spin{animation:spin 3.2s ease-out infinite;transform-origin:715px 70px}.sway{animation:sway 3.8s ease-in-out infinite;transform-origin:748px 162px}
+ .fan{animation:fan 3.8s ease-in-out infinite;transform-origin:-12px 19px}.rose{animation:rose 3.6s ease-in-out infinite;transform-origin:0 0}.pulse{animation:pulse 4.7s infinite}
+ @keyframes walk{0%,100%{transform:translate(0,0)}7%{transform:translate(25px,-22px) rotate(10deg)}15%,20%{transform:translate(50px,0)}26%{transform:translate(75px,-22px) rotate(9deg)}34%,40%{transform:translate(100px,0)}48%{transform:translate(126px,-22px) rotate(10deg)}56%,64%{transform:translate(151px,0)}80%{transform:translate(76px,-30px) rotate(-17deg)}96%{transform:translate(0,0)}}
+ @keyframes spin{0%,12%,100%{transform:translate(0,0) rotate(0)}29%{transform:translate(-17px,-14px) rotate(-90deg)}48%{transform:translate(-29px,0) rotate(-180deg)}59%{transform:translate(-16px,-9px) rotate(-270deg)}76%{transform:translate(0,0) rotate(-360deg)}77%{transform:translate(0,0) rotate(0)}}
+ @keyframes sway{0%,100%{transform:rotate(0)}26%{transform:rotate(11deg) translateY(-10px)}59%{transform:rotate(-6deg) translateY(3px)}}
+ @keyframes fan{0%,100%{transform:rotate(-26deg)}26%{transform:rotate(-51deg)}59%{transform:rotate(-15deg)}}
+ @keyframes rose{0%,100%{transform:translateY(0)}24%{transform:translateY(-21px) rotate(-8deg)}34%,61%{transform:translateY(-41px)}75%{transform:translateY(-29px) rotate(7deg)}}
+ @keyframes pulse{0%,100%{opacity:.55}20%,55%{opacity:1}37%,75%{opacity:.35}}
+ @media(prefers-reduced-motion:reduce){.walk,.spin,.sway,.fan,.rose,.pulse{animation:none}.fan{transform:rotate(-26deg)}}
+</style>
+<path d="M0 0h820v220H0z" fill="url(#desk)"/><path d="M0 0h820v220H0z" fill="url(#felt)"/>
+<path d="M-30 143 154 33l267 44-178 147z" fill="#192441" opacity=".38"/><path d="M-36 106 156 14l238 55-179 135z" fill="#523b67" stroke="#a884af" stroke-width="2"/><path d="m-20 107 180-81 220 50-167 116z" fill="#78628e"/><path d="m24 105 145-61 170 37-127 88z" fill="none" stroke="#d7bdd7" stroke-width="2" stroke-dasharray="7 8"/>
+<g transform="translate(572 127) rotate(-13)">
+ <rect x="-151" y="-89" width="303" height="183" rx="23" fill="#28203c" opacity=".75"/>
+ <rect x="-151" y="-97" width="303" height="182" rx="23" fill="url(#board)" stroke="#433453" stroke-width="3"/>
+ <rect x="-135" y="-81" width="270" height="150" rx="15" fill="#694d75" stroke="#ffe0bd" stroke-width="2"/>
+ <g fill="#b9e8d1" stroke="#453457" stroke-width="1.5">
+ <rect x="-123" y="-68" width="49" height="39" rx="8"/><rect x="-72" y="-68" width="49" height="39" rx="8" fill="#ffdb9d"/><rect x="-21" y="-68" width="49" height="39" rx="8" fill="#f3b4cf"/><rect x="30" y="-68" width="49" height="39" rx="8" fill="#e1c4f1"/><rect x="81" y="-68" width="42" height="39" rx="8" fill="#bcdff5"/>
+ <rect x="-123" y="-27" width="49" height="39" rx="8" fill="#e1c4f1"/><rect x="81" y="-27" width="42" height="39" rx="8" fill="#ffd7a3"/>
+ <rect x="-123" y="14" width="49" height="42" rx="8" fill="#f6bbbe"/><rect x="-72" y="14" width="49" height="42" rx="8" fill="#cdf2db"/><rect x="-21" y="14" width="49" height="42" rx="8" fill="#ffdeab"/><rect x="30" y="14" width="49" height="42" rx="8" fill="#c6def9"/><rect x="81" y="14" width="42" height="42" rx="8" fill="#d8c2f6"/>
+ </g>
+ <path d="M-47-10q21-19 42 0t42 0" fill="none" stroke="#ffe1aa" stroke-width="2" stroke-dasharray="3 5"/>
+ <g transform="translate(-94 25)"><g class="rose"><use href="#token" fill="#fa9baf"/></g></g><g transform="translate(52 -52)"><use href="#token" fill="#f8c679"/></g>
+ <g transform="translate(-47 32)"><g class="walk"><ellipse cx="0" cy="10" rx="18" ry="5" fill="#493856" opacity=".42"/><use href="#token" fill="url(#tile)"/></g></g>
+</g>
+<g class="spin"><g transform="translate(718 56) rotate(18)"><rect x="-21" y="-17" width="48" height="48" rx="10" fill="#80668c"/><rect x="-21" y="-25" width="48" height="48" rx="10" fill="#ffefc2" stroke="#443355" stroke-width="2.8"/><use href="#pip" x="-10" y="-13"/><use href="#pip" x="16" y="-13"/><use href="#pip" x="3" y="-1"/><use href="#pip" x="-10" y="11"/><use href="#pip" x="16" y="11"/></g></g>
+<g class="sway"><g transform="translate(756 162) rotate(20)"><rect x="-37" y="-44" width="45" height="68" rx="8" fill="#f6b6cf" stroke="#513859" stroke-width="2.6" class="fan"/><rect x="-11" y="-43" width="45" height="68" rx="8" fill="#b0e8da" stroke="#513859" stroke-width="2.6"/><path d="M11-31l11 22L11 12 0-9z" fill="#fff0bc" stroke="#688592" stroke-width="2"/></g></g>
+<g class="pulse" fill="#e9b5ed" opacity=".8"><circle cx="448" cy="27" r="4"/><circle cx="345" cy="175" r="6"/><circle cx="795" cy="93" r="4"/></g>
+</svg>

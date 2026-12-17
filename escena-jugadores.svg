@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 116"><style>
+.hop{animation:hop 1.65s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.hop.b{animation-delay:-.65s}.hop.c{animation-delay:-1.12s}
+.fan{animation:fan 2.25s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.fan.b{animation-delay:-1.12s}
+.wheel{animation:wheel 3.25s cubic-bezier(.27,.58,.41,1) infinite;transform-box:fill-box;transform-origin:center}
+.star{animation:spark 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.star.b{animation-delay:-.8s}
+.left{animation:left 2.5s ease-in-out infinite}.right{animation:right 2.5s ease-in-out infinite}
+@keyframes hop{0%,63%,100%{transform:none}29%{transform:translateY(-13px) rotate(-9deg)}46%{transform:translateY(-5px) rotate(4deg)}}
+@keyframes fan{0%,100%{transform:rotate(-13deg) translateX(-8px)}50%{transform:rotate(12deg) translate(10px,-8px)}}
+@keyframes spark{0%,100%{transform:scale(.7) rotate(-9deg);opacity:.65}48%{transform:scale(1.13) rotate(10deg);opacity:1}}
+@keyframes left{0%,100%{transform:translate(12px,4px)}50%{transform:translate(-5px,-6px)}}
+@keyframes right{0%,100%{transform:translate(-12px,-3px)}50%{transform:translate(6px,6px)}}
+@keyframes wheel{0%{transform:rotate(0)}70%,100%{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><path id="pawn" d="M17 3a7 7 0 0 1 4 13l9 5-4 7-5-3 3 12H10l3-12-5 3-4-7 9-5a7 7 0 0 1 4-13Z"/><path id="burst" d="M0-9V9M-9 0H9"/><path id="badge" d="m0-14 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1Z"/></defs><g stroke="#49365e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M43 87Q68 46 119 43t81-34v107H19Z" fill="#a4d5c4" stroke="none"/><circle cx="170" cy="27" r="40" fill="#70b8a4" opacity=".37" stroke="none"/><path d="M28 103Q70 79 103 94t103-14" stroke="#70b8a4" stroke-width="2" stroke-dasharray="3 7" fill="none"/><ellipse cx="136" cy="90" rx="60" ry="15" fill="#c8ead7"/><g transform="translate(85 39) scale(1.22)"><use class="hop b" href="#pawn" fill="#f8aece"/></g><g transform="translate(118 45) scale(1.19)"><use class="hop" href="#pawn" fill="#ffe7a4"/></g><g transform="translate(150 47) scale(1.13)"><use class="hop c" href="#pawn" fill="#9cc1f7"/></g><g transform="translate(178 26)"><use href="#burst" class="star "/></g><g transform="translate(71 58)"><use href="#burst" class="star b"/></g></g></svg>
